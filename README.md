@@ -39,32 +39,12 @@ Active contributor to:
 
 ## Tech Stack
 
-**AI & ML**
-
-<img src="https://img.shields.io/badge/Affective_Computing-1A1410?style=flat-square&labelColor=1A1410&color=8E7CC3" />
-<img src="https://img.shields.io/badge/Multimodal_Learning-1A1410?style=flat-square&labelColor=1A1410&color=8E7CC3" />
-<img src="https://img.shields.io/badge/LLM_Agents-1A1410?style=flat-square&labelColor=1A1410&color=8E7CC3" />
-<img src="https://img.shields.io/badge/PyTorch-111111?style=flat-square&logo=pytorch&logoColor=8E7CC3" />
-
-**Languages**
-
-<img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=8E7CC3" />
-<img src="https://img.shields.io/badge/Java-111111?style=flat-square&logo=openjdk&logoColor=8E7CC3" />
-<img src="https://img.shields.io/badge/Go-111111?style=flat-square&logo=go&logoColor=8E7CC3" />
-<img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=8E7CC3" />
-<img src="https://img.shields.io/badge/Dart-111111?style=flat-square&logo=dart&logoColor=8E7CC3" />
-
-**Web & Mobile**
-
-<img src="https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi&logoColor=8E7CC3" />
-<img src="https://img.shields.io/badge/Vue-111111?style=flat-square&logo=vuedotjs&logoColor=8E7CC3" />
-<img src="https://img.shields.io/badge/Flutter-111111?style=flat-square&logo=flutter&logoColor=8E7CC3" />
-
-**Tools**
-
-<img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=8E7CC3" />
-<img src="https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=8E7CC3" />
-<img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=8E7CC3" />
+| | |
+| --- | --- |
+| **AI & ML** | <img src="https://img.shields.io/badge/Affective_Computing-1A1410?style=flat-square&labelColor=1A1410&color=8E7CC3" /> <img src="https://img.shields.io/badge/Multimodal_Learning-1A1410?style=flat-square&labelColor=1A1410&color=8E7CC3" /> <img src="https://img.shields.io/badge/LLM_Agents-1A1410?style=flat-square&labelColor=1A1410&color=8E7CC3" /> <img src="https://img.shields.io/badge/PyTorch-111111?style=flat-square&logo=pytorch&logoColor=8E7CC3" /> |
+| **Languages** | <img src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=8E7CC3" /> <img src="https://img.shields.io/badge/Java-111111?style=flat-square&logo=openjdk&logoColor=8E7CC3" /> <img src="https://img.shields.io/badge/Go-111111?style=flat-square&logo=go&logoColor=8E7CC3" /> <img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=8E7CC3" /> <img src="https://img.shields.io/badge/Dart-111111?style=flat-square&logo=dart&logoColor=8E7CC3" /> |
+| **Web & Mobile** | <img src="https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi&logoColor=8E7CC3" /> <img src="https://img.shields.io/badge/Vue-111111?style=flat-square&logo=vuedotjs&logoColor=8E7CC3" /> <img src="https://img.shields.io/badge/Flutter-111111?style=flat-square&logo=flutter&logoColor=8E7CC3" /> |
+| **Tools** | <img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=8E7CC3" /> <img src="https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=8E7CC3" /> <img src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=8E7CC3" /> |
 
 ## About Me
 
@@ -83,17 +63,6 @@ class Crocusiris:
 me = Crocusiris()
 me.say_hello()
 ```
-
-## GitHub Stats
-
-<img src="https://streak-stats.demolab.com/?user=crocusiris&theme=dark&background=0B0B0C&hide_border=true&ring=8E7CC3&fire=8E7CC3&currStreakLabel=8E7CC3&sideLabels=F4EFE9&currStreakNum=F4EFE9&sideNums=F4EFE9&dates=8A8580" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=crocusiris&layout=compact&bg_color=0B0B0C&title_color=8E7CC3&text_color=F4EFE9&hide_border=true" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/crocusiris/crocusiris/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/crocusiris/crocusiris/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/crocusiris/crocusiris/output/github-contribution-grid-snake.svg" />
-</picture>
 
 ## Let's Connect
 
